@@ -1,0 +1,6 @@
+{
+  "name": "NATURORA Cooking Oils",
+  "description": "Traditional Purity, Modern Manufacturing — NATURORA pure cooking oil manufacturing and direct-to-consumer e-commerce platform with live commodity market reference pricing, package management, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

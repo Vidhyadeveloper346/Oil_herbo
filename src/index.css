@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-900: #12291c;
+  --color-forest-800: #1a3c2a;
+  --color-forest-700: #25523b;
+  --color-forest-600: #356c4f;
+  --color-sage-100: #ebf0ec;
+  --color-sage-200: #d8e1da;
+  --color-cream-50: #faf9f5;
+  --color-cream-100: #f3f0e7;
+  --color-sand-200: #e3dfd3;
+  --color-sand-300: #d2ccb8;
+  --color-gold-700: #87621b;
+  --color-gold-600: #9a7221;
+  --color-gold-500: #b88a2e;
+  --color-gold-100: #fbf4e4;
+  --color-ink-900: #1f2922;
+  --color-ink-700: #3c4740;
+  --color-ink-500: #58655c;
+  --color-ink-400: #758279;
+
+  --font-display: "Cormorant Garamond", "Noto Serif Tamil", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream-50);
+    color: var(--color-ink-900);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    outline-color: var(--color-gold-600);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
